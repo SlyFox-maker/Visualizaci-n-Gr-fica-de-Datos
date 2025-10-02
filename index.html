@@ -8,7 +8,6 @@
       google.charts.setOnLoadCallback(drawCharts);
 
       function drawCharts() {
-        // 1. Line Chart - Evolución de pobreza
         var data1 = google.visualization.arrayToDataTable([
           ['Año', 'Pobreza %'],
           ['2008', 44.4], ['2010', 46.1], ['2012', 45.5],
@@ -17,7 +16,6 @@
         var chart1 = new google.visualization.LineChart(document.getElementById('chart1'));
         chart1.draw(data1, {title:'Evolución de la pobreza en México (2008-2018)'});
 
-        // 2. Column Chart - Pobreza extrema
         var data2 = google.visualization.arrayToDataTable([
           ['Año', 'Pobreza extrema %'],
           ['2008', 11.0], ['2010', 11.3], ['2012', 9.8],
@@ -26,7 +24,6 @@
         var chart2 = new google.visualization.ColumnChart(document.getElementById('chart2'));
         chart2.draw(data2, {title:'Pobreza extrema en México (2008-2018)'});
 
-        // 3. Bar Chart - Carencias sociales
         var data3 = google.visualization.arrayToDataTable([
           ['Carencia', 'Población %'],
           ['Rezago educativo', 16.9],
@@ -39,7 +36,6 @@
         var chart3 = new google.visualization.BarChart(document.getElementById('chart3'));
         chart3.draw(data3, {title:'Carencias sociales (2018)'});
 
-        // 4. Pie Chart - Condición de la población
         var data4 = google.visualization.arrayToDataTable([
           ['Condición', 'Porcentaje'],
           ['Vulnerable por ingresos', 19.1],
@@ -51,7 +47,6 @@
         var chart4 = new google.visualization.PieChart(document.getElementById('chart4'));
         chart4.draw(data4, {title:'Distribución de la población (2018)'});
 
-        // 5. Column Chart agrupado - Urbano vs Rural
         var data5 = google.visualization.arrayToDataTable([
           ['Zona', 'Pobreza %', 'Pobreza extrema %'],
           ['Urbana', 37.6, 5.4],
@@ -71,3 +66,4 @@
     <div id="chart5" style="width: 800px; height: 400px;"></div>
   </body>
 </html>
+
